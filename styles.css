@@ -80,3 +80,40 @@ nav a:hover, nav a[aria-current] { color: #111; }
   *, *::before, *::after { transition: none !important; }
   .js main .hero img { transform: none; }
 }
+
+/* Phase 2 */
+h2, h3 { margin: 0; line-height: 1.35; }
+.copy { display: grid; gap: 1.5rem; align-content: start; }
+.case img { width: 100%; }
+.phones img { max-width: 25.5rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.pair > div:first-child { display: grid; gap: 1.25rem; max-width: 33rem; padding-left: clamp(0rem, 8vw, 7rem); }
+.pair h2 { font-size: 1.1875rem; }
+.video { width: 100%; background: #e8e8e8; }
+video { width: 100%; height: auto; display: block; }
+.square { aspect-ratio: 1; } .card.video, .video.card { aspect-ratio: 4 / 5; } .wide { aspect-ratio: 16 / 11; }
+.grid { display: grid; gap: 2.25rem; }
+.four { grid-template-columns: repeat(4, 1fr); } .two { grid-template-columns: 1fr 1fr; } .three { grid-template-columns: repeat(3, 1fr); }
+.group { display: grid; gap: 2.25rem; }
+.caption { border-bottom: 1px solid #ccc; padding-bottom: 1.5rem; color: var(--color-muted); }
+.caption h2 { font-size: 1rem; font-weight: 400; text-transform: uppercase; }
+.about { max-width: 81rem; margin-inline: auto; display: grid; gap: var(--space-module); }
+.lead, .big, .resume { width: 100%; max-width: 67.125rem; margin-inline: auto; }
+.lead { display: grid; gap: 1.5rem; }
+.lead p { max-width: 33rem; }
+.about h1, .about h2, .big { font-weight: 400; font-size: clamp(2rem, 3vw, 2.5rem); line-height: 1.3; }
+.contact { font-size: 1.1875rem; line-height: 2; overflow-wrap: anywhere; }
+.contact a { color: var(--color-accent); }
+.about .hero img { width: 100%; }
+.resume { display: grid; grid-template-columns: 1.25fr 1fr; gap: 5rem; border-top: 1px solid #ccc; padding-top: 4rem; align-items: start; }
+.resume section { display: grid; gap: .75rem; }
+.resume h3 { font-size: 1.1875rem; margin-top: 1.5rem; }
+.dim { color: var(--color-muted); }
+.skills { columns: 2; }
+.button { justify-self: start; margin-top: 2rem; padding: 1.25rem 2rem; background: var(--color-accent); color: #111; text-transform: uppercase; }
+@media (max-width: 44rem) {
+  .pair, .two, .three, .resume { grid-template-columns: 1fr; }
+  .four { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .grid, .group { gap: .75rem; }
+  .pair > div:first-child { padding-left: 0; }
+}
