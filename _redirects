@@ -1,0 +1,11 @@
+# Old Squarespace URL -> new URL (permanent)
+/my-bmw-dashboard-copy      /bmw-resource-center/         301
+/my-bmw-dashboard-copy/     /bmw-resource-center/         301
+/vitalite-website-design-1  /smashburger-website-design/  301
+/vitalite-website-design-1/ /smashburger-website-design/  301
+/about-1                    /about/                       301
+/about-1/                   /about/                       301
+/work                       /                             301
+
+# Add more here, one per line:
+# /old-path  /new-path/  301
