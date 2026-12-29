@@ -136,3 +136,11 @@ video { width: 100%; height: auto; display: block; }
 .resume section h2 ~ h2 { margin-top: 2.5rem; padding-top: 3rem; border-top: 1px solid #ccc; }
 .skills { margin-top: 1.5rem; color: #757575; font-size: 1rem; line-height: 1.4; }
 @media (max-width: 53rem) { .lead { grid-template-columns: 1fr; } }
+
+/* About intro: fixed column widths (replaces the earlier .lead column rules) */
+.about .lead { grid-template-columns: minmax(0, 1fr) max-content; column-gap: 3rem; }
+.about .lead h1 { max-width: 20em; font-size: clamp(2rem, 2.6vw, 2.25rem); letter-spacing: -.02em; line-height: 1.44; }
+.about .lead p { max-width: none; font-size: .875rem; line-height: 1.8; letter-spacing: .02em; }
+@media (min-width: 70rem) { .about .lead { grid-template-columns: 33rem max-content; column-gap: 8.5625rem; } }
+@media (max-width: 53rem) { .about .lead { grid-template-columns: 1fr; } }
+.about .lead .contact { font-size: 1.0938rem; line-height: 2.4; }
