@@ -117,3 +117,11 @@ video { width: 100%; height: auto; display: block; }
   .grid, .group { gap: .75rem; }
   .pair > div:first-child { padding-left: 0; }
 }
+/* About: intro columns, inline links, resume button */
+.lead { grid-template-columns: minmax(0, 32.5rem) max-content; justify-content: start; column-gap: clamp(2.5rem, 11vw, 9.75rem); row-gap: 1.25rem; align-items: start; }
+.lead h1 { grid-column: 1 / -1; max-width: 18em; }
+.contact { line-height: 2.1; }
+.big a { color: var(--color-accent); text-decoration: underline; text-underline-offset: .12em; }
+.button { display: inline-block; min-width: 10.25rem; margin-top: 2.5rem; padding: 1.25rem 2rem; color: #fff; text-align: center; font-size: .875rem; font-stretch: 75%; }
+.button:hover { filter: brightness(.92); }
+@media (max-width: 53rem) { .lead { grid-template-columns: 1fr; } }
