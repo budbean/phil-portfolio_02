@@ -125,3 +125,14 @@ video { width: 100%; height: auto; display: block; }
 .button { display: inline-block; min-width: 10.25rem; margin-top: 2.5rem; padding: 1.25rem 2rem; color: #fff; text-align: center; font-size: .875rem; font-stretch: 75%; }
 .button:hover { filter: brightness(.92); }
 @media (max-width: 53rem) { .lead { grid-template-columns: 1fr; } }
+
+/* About: full-width intro and resume rhythm, matched to the design */
+.lead { grid-template-columns: minmax(0, calc(61.8% - 2rem)) minmax(max-content, 1fr); column-gap: 2rem; }
+.contact { font-weight: 600; letter-spacing: .04em; line-height: 2.2; }
+.contact b { color: #111; }
+.resume h3 { margin-top: 1.75rem; font-size: 1.125rem; letter-spacing: .05em; color: #111; }
+.resume p { font-size: .875rem; }
+.resume .dim { font-size: 1rem; color: #757575; }
+.resume section h2 ~ h2 { margin-top: 2.5rem; padding-top: 3rem; border-top: 1px solid #ccc; }
+.skills { margin-top: 1.5rem; color: #757575; font-size: 1rem; line-height: 1.4; }
+@media (max-width: 53rem) { .lead { grid-template-columns: 1fr; } }
